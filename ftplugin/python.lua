@@ -1,1 +1,1 @@
-require('kjuq.utils.skeleton').paste_skeleton('python.py')
+require('template').paste_skeleton('python.py')

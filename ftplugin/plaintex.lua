@@ -1,1 +1,1 @@
-require('kjuq.utils.skeleton').paste_skeleton('plaintex.tex')
+require('template').paste_skeleton('plaintex.tex')

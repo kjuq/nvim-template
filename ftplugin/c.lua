@@ -1,1 +1,1 @@
-require("nvim-template").paste_template("c.c")
+require('template').paste_template('c.c')

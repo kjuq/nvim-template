@@ -1,1 +1,1 @@
-require('kjuq.utils.skeleton').paste_skeleton('editorconfig')
+require('template').paste_skeleton('editorconfig')
