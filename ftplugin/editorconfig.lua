@@ -1,1 +1,1 @@
-require('template').paste_skeleton('editorconfig')
+require('template').paste_template('editorconfig')

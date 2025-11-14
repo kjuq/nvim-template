@@ -1,1 +1,1 @@
-require('template').paste_skeleton('python.py')
+require('template').paste_template('python.py')

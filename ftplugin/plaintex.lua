@@ -1,1 +1,1 @@
-require('template').paste_skeleton('plaintex.tex')
+require('template').paste_template('plaintex.tex')

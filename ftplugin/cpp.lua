@@ -1,1 +1,1 @@
-require('template').paste_skeleton('cpp.cpp')
+require('template').paste_template('cpp.cpp')
