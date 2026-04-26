@@ -1,8 +1,8 @@
-#include <bits/stdc++.h>
+#include <iostream>
+#include <ranges>
 using namespace std;
 
-auto rep(int end) { return(views::iota(0, end)); }
-auto seq(int begin, int end) { return(views::iota(begin, end + 1)); }
+auto rep(int end) { return (std::views::iota(0, end)); }
+auto seq(int begin, int end) { return (std::views::iota(begin, end + 1)); }
 
-signed main() {
-}
+signed main() {}
